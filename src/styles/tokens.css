@@ -1,0 +1,64 @@
+/* ==========================================================================
+   فونت و متغیرهای طراحی
+   فونت Vazirmatn (نسخه متغیر) همراه مجوز OFL در src/assets/fonts قرار دارد.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../assets/fonts/Vazirmatn-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* رنگ‌های اصلی */
+  --navy-950: #061326;
+  --navy-900: #0a1d38;
+  --navy-800: #0f2b50;
+  --navy-700: #173d6f;
+  --navy-600: #235287;
+
+  --blue-700: #1450a8;
+  --blue-600: #1d63d8;
+  --blue-500: #3b82f6;
+  --blue-400: #60a5fa;
+  --blue-300: #93c5fd;
+  --blue-200: #bfdbfe;
+  --blue-100: #dbeafe;
+  --blue-50: #eef5ff;
+
+  /* رنگ‌های متنی و سطوح */
+  --ink: #0b1d36;
+  --text: #33475f;
+  --muted: #5c6f88;
+  --line: #dce6f2;
+  --line-soft: #e8eff7;
+  --line-strong: #c6d5e8;
+
+  --bg: #f5f8fc;
+  --bg-deep: #edf4fc;
+  --surface: #ffffff;
+  --surface-soft: #f8fafd;
+  --placeholder-bg: #e8eef5;
+
+  /* سایه‌ها */
+  --shadow-xs: 0 1px 2px rgba(11, 29, 54, 0.04), 0 3px 10px rgba(11, 29, 54, 0.04);
+  --shadow-sm: 0 4px 14px rgba(11, 29, 54, 0.06), 0 1px 3px rgba(11, 29, 54, 0.04);
+  --shadow-md: 0 16px 38px -12px rgba(11, 29, 54, 0.14), 0 4px 12px rgba(11, 29, 54, 0.05);
+  --shadow-lg: 0 32px 68px -24px rgba(7, 20, 38, 0.32);
+  --shadow-blue: 0 14px 30px -8px rgba(29, 99, 216, 0.45);
+
+  /* گردی گوشه‌ها */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+
+  /* حرکت و اندازه */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --header-height: 78px;
+  --container-width: 1240px;
+}
